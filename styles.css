@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #E8F4FD 0%, #D6E9F8 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    height: 600px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.left-section {
+    flex: 1;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #F0F8FF 0%, #E6F3FF 100%);
+}
+
+.welcome-text {
+    font-size: 48px;
+    font-weight: 300;
+    color: #4A90E2;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.logo-container {
+    margin-bottom: 40px;
+}
+
+.pet-illustration {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo-image {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 42px;
+    font-weight: bold;
+    color: #4A90E2;
+    letter-spacing: 2px;
+}
+
+.description {
+    max-width: 320px;
+}
+
+.main-description {
+    font-size: 18px;
+    color: #4A90E2;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.sub-description {
+    font-size: 18px;
+    color: #4A90E2;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.right-section {
+    flex: 1;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 320px;
+}
+
+.login-title {
+    font-size: 24px;
+    color: #4A90E2;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px 0;
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #999;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tab.active {
+    color: #4A90E2;
+    font-weight: 500;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #4A90E2;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #E5E5E5;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    background: #FAFAFA;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4A90E2;
+    background: white;
+}
+
+.login-button {
+    width: 100%;
+    padding: 14px;
+    background: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.login-button:hover {
+    background: #357ABD;
+}
+
+.forgot-password {
+    text-align: center;
+    color: #4A90E2;
+    text-decoration: underline;
+    font-size: 14px;
+    display: block;
+}
+
+.forgot-password:hover {
+    color: #357ABD;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+        max-width: 400px;
+    }
+    
+    .left-section {
+        padding: 40px 20px;
+    }
+    
+    .welcome-text {
+        font-size: 36px;
+    }
+    
+    .brand-name {
+        font-size: 32px;
+    }
+    
+    .main-description,
+    .sub-description {
+        font-size: 16px;
+    }
+    
+    .right-section {
+        padding: 40px 20px;
+    }
+    
+    .logo-image {
+        width: 100px;
+        height: 80px;
+    }
+}
